@@ -6,7 +6,7 @@
 
 ## Sobre o módulo
 
-Mostra por que os dados precisam ser preparados antes da análise e como fazer isso em uma planilha. Cobre os problemas mais comuns de uma base — valores ausentes, duplicados, inconsistências e outliers —, as técnicas de limpeza e de transformação e a organização no formato de "dados arrumados": uma variável por coluna e um caso por linha.
+Mostra por que os dados precisam ser preparados antes da análise e como fazer isso em uma planilha. Cobre os problemas mais comuns de uma base: valores ausentes, duplicados, inconsistências e outliers, as técnicas de limpeza e de transformação e a organização no formato de "dados arrumados": uma variável por coluna e um caso por linha.
 
 ## Objetivos de aprendizagem
 
