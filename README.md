@@ -45,8 +45,8 @@ A experiência de 2024 resultou nos seguintes pontos:
 
 A partir dessa avaliação, em 2026 o material foi revisto do zero, tendo como referência as habilidades de **Computação da BNCC para o Ensino Médio (EM13CO)**. Uma matriz de alinhamento indicou, módulo a módulo, o que manter, o que completar e o que criar. As principais mudanças foram:
 
-- **Apostilas para cada módulo:** além dos slides para as oficinas, foram construídas apostilas. Todas seguem o mesmo molde — apresentação, objetivos, box de alinhamento à BNCC, teoria, glossário, atividade prática, quiz de **4 questões** com gabarito e referências.
-- **Trilha reorganizada:** os módulos seguem o caminho real de quem trabalha com dados — entender, obter, tratar, analisar, proteger e prever.
+- **Apostilas para cada módulo:** além dos slides para as oficinas, foram construídas apostilas. Todas seguem o mesmo molde: apresentação, objetivos, box de alinhamento à BNCC, teoria, glossário, atividade prática, quiz de **4 questões** com gabarito e referências.
+- **Trilha reorganizada:** os módulos seguem o caminho real de quem trabalha com dados: entender, obter, tratar, analisar, proteger e prever.
 - **Fusão de módulos:** Geração e Utilização de dados passaram a formar um único módulo, Obtenção e Avaliação.
 - **Limpeza com módulo próprio:** o Pré-processamento saiu de dentro da análise e ganhou espaço dedicado.
 - **IA na prática:** o antigo módulo teórico de IA deu lugar a um módulo em que os alunos treinam um modelo de previsão.
