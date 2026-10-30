@@ -37,7 +37,7 @@ A atividade prática está na própria apostila, ao final da parte teórica, seg
 
 ## Materiais de apoio
 
-- **[Base_Oficina_Pre-processamento.xlsx](Base_Oficina_Pre-processamento.xlsx)** — Base de treino para a atividade prática: pesquisa fictícia com 20 estudantes de Araranguá, com problemas inseridos de propósito — duplicados, campos vazios, "SC" e "Santa Catarina", espaços extras, uma idade de 150 anos e números guardados como texto. A aba **Pesquisa (suja)** é a que os alunos limpam; a aba **Cópia Limpa** serve de gabarito.
+- **[Base_Oficina_Pre-processamento.xlsx](Base_Oficina_Pre-processamento.xlsx)** : Base de treino para a atividade prática: pesquisa fictícia com 20 estudantes de Araranguá, com problemas inseridos de propósito : duplicados, campos vazios, "SC" e "Santa Catarina", espaços extras, uma idade de 150 anos e números guardados como texto. A aba **Pesquisa (suja)** é a que os alunos limpam; a aba **Cópia Limpa** serve de gabarito.
 
 ---
 
