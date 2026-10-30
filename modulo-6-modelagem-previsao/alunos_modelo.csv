@@ -1,0 +1,201 @@
+ID,Horas_estudo_semana,Frequencia_percent,Horas_sono,Bairro,Transporte,Resultado
+1,1,75,10,Cavos,A pé,Não passou
+2,11,97,9,Cavos,Ônibus,Passou
+3,9,80,6,Cavos,Bicicleta,Passou
+4,6,88,10,Centro,Carro,Passou
+5,6,78,7,Urussanguinha,Bicicleta,Não passou
+6,12,70,7,Mato Alto,Carro,Passou
+7,1,91,7,Coloninha,Bicicleta,Não passou
+8,10,99,5,Mato Alto,A pé,Passou
+9,3,70,10,Urussanguinha,Ônibus,Não passou
+10,1,91,4,Urussanguinha,Carro,Não passou
+11,7,70,5,Urussanguinha,A pé,Não passou
+12,14,89,5,Mato Alto,Carro,Passou
+13,11,92,5,Cavos,Bicicleta,Passou
+14,11,78,4,Coloninha,Ônibus,Passou
+15,10,90,4,Cavos,Carro,Passou
+16,11,71,8,Cavos,Carro,Não passou
+17,7,63,10,Coloninha,A pé,Não passou
+18,1,63,4,Coloninha,A pé,Não passou
+19,12,78,6,Centro,Bicicleta,Não passou
+20,6,97,7,Centro,Carro,Passou
+21,7,65,10,Mato Alto,A pé,Passou
+22,5,78,8,Mato Alto,Bicicleta,Não passou
+23,2,88,9,Centro,A pé,Não passou
+24,13,68,8,Mato Alto,Bicicleta,Não passou
+25,11,89,6,Cavos,Bicicleta,Passou
+26,9,72,5,Coloninha,A pé,Passou
+27,6,93,10,Coloninha,Bicicleta,Passou
+28,12,83,9,Coloninha,Carro,Passou
+29,8,82,4,Mato Alto,Carro,Passou
+30,6,67,9,Coloninha,A pé,Não passou
+31,6,78,4,Cavos,A pé,Não passou
+32,3,95,9,Coloninha,A pé,Passou
+33,1,60,9,Mato Alto,Ônibus,Não passou
+34,8,91,4,Coloninha,A pé,Passou
+35,13,80,7,Centro,Carro,Passou
+36,0,89,4,Cavos,Carro,Não passou
+37,12,87,7,Coloninha,Carro,Passou
+38,12,77,10,Coloninha,A pé,Passou
+39,4,72,4,Cavos,A pé,Passou
+40,9,85,6,Urussanguinha,Carro,Não passou
+41,2,65,10,Cavos,Ônibus,Não passou
+42,11,83,6,Urussanguinha,Bicicleta,Passou
+43,10,63,4,Urussanguinha,Carro,Não passou
+44,5,86,7,Mato Alto,A pé,Passou
+45,1,85,7,Cavos,A pé,Não passou
+46,14,63,8,Coloninha,A pé,Passou
+47,6,91,6,Mato Alto,A pé,Passou
+48,13,77,10,Mato Alto,A pé,Passou
+49,10,92,7,Urussanguinha,Carro,Passou
+50,11,61,6,Urussanguinha,Bicicleta,Não passou
+51,11,67,10,Mato Alto,Carro,Passou
+52,2,80,10,Cavos,Carro,Não passou
+53,5,67,7,Coloninha,Carro,Não passou
+54,7,73,4,Urussanguinha,A pé,Não passou
+55,7,87,8,Mato Alto,Ônibus,Passou
+56,0,65,7,Mato Alto,Carro,Não passou
+57,8,87,5,Cavos,A pé,Passou
+58,2,64,8,Cavos,A pé,Não passou
+59,11,67,9,Centro,Bicicleta,Passou
+60,10,84,4,Coloninha,Carro,Não passou
+61,13,92,9,Centro,Carro,Passou
+62,11,66,4,Cavos,Carro,Passou
+63,5,72,9,Centro,A pé,Não passou
+64,14,97,6,Coloninha,Carro,Passou
+65,6,100,4,Mato Alto,Carro,Passou
+66,4,83,10,Cavos,Bicicleta,Passou
+67,13,78,5,Mato Alto,Carro,Passou
+68,5,74,8,Urussanguinha,Carro,Passou
+69,1,85,5,Urussanguinha,Ônibus,Não passou
+70,7,84,10,Centro,A pé,Passou
+71,11,72,9,Urussanguinha,Ônibus,Passou
+72,2,60,9,Cavos,A pé,Não passou
+73,6,66,7,Cavos,A pé,Passou
+74,1,99,7,Centro,A pé,Não passou
+75,10,77,8,Cavos,Bicicleta,Passou
+76,7,79,9,Cavos,Bicicleta,Não passou
+77,4,79,9,Mato Alto,Bicicleta,Não passou
+78,3,92,4,Centro,Bicicleta,Não passou
+79,8,62,8,Mato Alto,Bicicleta,Não passou
+80,10,63,4,Urussanguinha,Bicicleta,Não passou
+81,14,71,6,Cavos,A pé,Passou
+82,6,79,9,Centro,Carro,Passou
+83,2,87,5,Urussanguinha,Ônibus,Não passou
+84,12,80,9,Urussanguinha,A pé,Passou
+85,9,78,7,Centro,Carro,Passou
+86,10,98,5,Urussanguinha,Bicicleta,Passou
+87,1,66,6,Mato Alto,A pé,Não passou
+88,4,83,7,Mato Alto,A pé,Passou
+89,11,82,9,Mato Alto,A pé,Passou
+90,12,79,8,Cavos,Ônibus,Passou
+91,6,93,10,Urussanguinha,A pé,Passou
+92,12,70,10,Cavos,Bicicleta,Passou
+93,12,99,9,Urussanguinha,Bicicleta,Passou
+94,5,73,8,Urussanguinha,Carro,Não passou
+95,13,82,6,Centro,Bicicleta,Passou
+96,4,81,6,Coloninha,Bicicleta,Passou
+97,3,94,4,Cavos,Bicicleta,Passou
+98,10,77,6,Mato Alto,A pé,Passou
+99,9,71,10,Centro,A pé,Passou
+100,2,60,6,Centro,Bicicleta,Não passou
+101,12,74,4,Mato Alto,A pé,Não passou
+102,2,93,8,Cavos,A pé,Não passou
+103,12,60,10,Centro,A pé,Não passou
+104,0,96,10,Centro,Carro,Passou
+105,11,82,5,Centro,Ônibus,Passou
+106,11,65,7,Mato Alto,Bicicleta,Não passou
+107,11,72,7,Centro,Ônibus,Passou
+108,9,82,5,Mato Alto,A pé,Passou
+109,7,72,5,Mato Alto,Ônibus,Passou
+110,10,64,5,Mato Alto,A pé,Não passou
+111,4,87,10,Cavos,Carro,Passou
+112,11,87,9,Mato Alto,A pé,Passou
+113,8,64,9,Cavos,Ônibus,Não passou
+114,6,71,9,Cavos,Carro,Não passou
+115,7,69,10,Urussanguinha,Bicicleta,Não passou
+116,8,87,4,Cavos,Ônibus,Não passou
+117,0,89,10,Mato Alto,Bicicleta,Não passou
+118,2,89,4,Mato Alto,Carro,Não passou
+119,3,98,7,Coloninha,Ônibus,Não passou
+120,1,91,8,Mato Alto,Bicicleta,Não passou
+121,6,73,6,Centro,Carro,Não passou
+122,10,64,5,Urussanguinha,Bicicleta,Passou
+123,9,85,5,Urussanguinha,Ônibus,Passou
+124,7,97,9,Centro,A pé,Passou
+125,12,99,6,Cavos,A pé,Passou
+126,8,69,6,Centro,Carro,Passou
+127,1,69,10,Cavos,Bicicleta,Não passou
+128,11,61,5,Centro,Ônibus,Não passou
+129,8,65,10,Mato Alto,Ônibus,Passou
+130,9,82,10,Cavos,Bicicleta,Passou
+131,8,82,8,Cavos,Bicicleta,Passou
+132,8,75,5,Mato Alto,Bicicleta,Não passou
+133,1,72,5,Urussanguinha,Ônibus,Não passou
+134,8,94,5,Cavos,Bicicleta,Passou
+135,11,78,8,Coloninha,Ônibus,Passou
+136,4,93,5,Cavos,Carro,Passou
+137,9,99,7,Cavos,A pé,Passou
+138,0,73,4,Coloninha,A pé,Não passou
+139,5,68,7,Cavos,Ônibus,Passou
+140,6,99,4,Urussanguinha,Bicicleta,Passou
+141,14,86,8,Urussanguinha,Bicicleta,Passou
+142,3,71,4,Cavos,Ônibus,Não passou
+143,4,85,5,Cavos,Carro,Não passou
+144,6,81,5,Coloninha,Ônibus,Passou
+145,14,97,9,Cavos,A pé,Passou
+146,12,70,4,Coloninha,A pé,Passou
+147,0,100,7,Mato Alto,Carro,Passou
+148,3,98,8,Coloninha,A pé,Não passou
+149,12,67,7,Coloninha,Carro,Não passou
+150,0,66,8,Centro,Ônibus,Não passou
+151,12,81,9,Urussanguinha,A pé,Passou
+152,4,61,6,Centro,Ônibus,Não passou
+153,13,72,9,Centro,Bicicleta,Não passou
+154,4,77,6,Urussanguinha,Ônibus,Não passou
+155,6,99,10,Mato Alto,Carro,Passou
+156,9,100,7,Mato Alto,Bicicleta,Passou
+157,1,66,9,Cavos,Ônibus,Não passou
+158,8,96,10,Coloninha,Bicicleta,Passou
+159,7,63,9,Centro,Carro,Passou
+160,11,90,9,Cavos,Ônibus,Passou
+161,14,94,7,Centro,A pé,Passou
+162,9,96,4,Mato Alto,Ônibus,Passou
+163,6,69,7,Urussanguinha,Carro,Não passou
+164,6,96,5,Urussanguinha,A pé,Passou
+165,6,64,10,Coloninha,Carro,Não passou
+166,12,81,5,Cavos,Bicicleta,Passou
+167,4,79,5,Cavos,Bicicleta,Não passou
+168,2,72,5,Mato Alto,Ônibus,Não passou
+169,5,60,8,Centro,Carro,Não passou
+170,0,91,7,Coloninha,A pé,Passou
+171,1,73,10,Cavos,Ônibus,Não passou
+172,1,87,6,Urussanguinha,Ônibus,Passou
+173,11,76,5,Centro,Ônibus,Não passou
+174,10,75,4,Cavos,Ônibus,Passou
+175,10,96,4,Urussanguinha,A pé,Passou
+176,6,63,6,Urussanguinha,A pé,Não passou
+177,10,90,10,Mato Alto,A pé,Passou
+178,2,90,7,Centro,Bicicleta,Passou
+179,13,75,10,Coloninha,Ônibus,Passou
+180,7,70,4,Urussanguinha,Bicicleta,Não passou
+181,14,60,4,Urussanguinha,Bicicleta,Passou
+182,2,98,9,Cavos,Bicicleta,Não passou
+183,7,98,4,Centro,Bicicleta,Passou
+184,10,69,4,Centro,Bicicleta,Passou
+185,7,61,6,Mato Alto,Bicicleta,Não passou
+186,6,65,10,Mato Alto,Bicicleta,Não passou
+187,2,62,8,Centro,Bicicleta,Não passou
+188,5,94,4,Cavos,Ônibus,Não passou
+189,3,96,9,Mato Alto,A pé,Não passou
+190,4,66,9,Centro,Carro,Não passou
+191,10,90,9,Centro,Ônibus,Passou
+192,9,67,10,Mato Alto,Bicicleta,Não passou
+193,9,75,5,Cavos,A pé,Não passou
+194,5,84,10,Urussanguinha,Ônibus,Passou
+195,14,89,6,Mato Alto,Bicicleta,Passou
+196,1,95,9,Coloninha,Bicicleta,Passou
+197,5,61,8,Urussanguinha,Bicicleta,Não passou
+198,1,68,9,Mato Alto,Ônibus,Não passou
+199,5,71,8,Coloninha,Carro,Não passou
+200,14,72,8,Mato Alto,Bicicleta,Passou
