@@ -6,7 +6,7 @@
 
 ## Sobre o módulo
 
-Módulo de abertura da trilha. Apresenta o que é um dado e o vocabulário básico para trabalhar com ele — unidade observacional, variável e base de dados —, os tipos de variáveis, as formas de organização dos dados e as etapas de uma análise. É a base conceitual para todos os módulos seguintes.
+Módulo de abertura da trilha. Apresenta o que é um dado e o vocabulário básico para trabalhar com ele unidade observacional, variável e base de dados, os tipos de variáveis, as formas de organização dos dados e as etapas de uma análise. É a base conceitual para todos os módulos seguintes.
 
 ## Objetivos de aprendizagem
 
