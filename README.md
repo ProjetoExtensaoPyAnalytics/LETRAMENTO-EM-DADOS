@@ -43,7 +43,7 @@ A experiência de 2024 resultou nos seguintes pontos:
 
 ### A retomada em 2026
 
-A partir dessa avaliação, em 2026 o material foi revisto do zero, tendo como referência as habilidades de **Computação da BNCC para o Ensino Médio (EM13CO)**. Uma matriz de alinhamento indicou, módulo a módulo, o que manter, o que completar e o que criar. As principais mudanças foram:
+A partir dessa avaliação, em 2026 o material foi revisto do zero, tendo como referência as habilidades e competências previstas na **BNCC Computação para o Ensino Médio**. Foi desenvolvida uma matriz de alinhamento com as habilidades da BNCC relacionadas à compreensão e a utilização de dados e o material das oficinas já desenvolvido em 2024. Isso permitiu indificar, módulo a módulo, o que manter, o que completar e o que criar. As principais mudanças foram:
 
 - **Apostilas para cada módulo:** além dos slides para as oficinas, foram construídas apostilas. Todas seguem o mesmo molde: apresentação, objetivos, box de alinhamento à BNCC, teoria, glossário, atividade prática, quiz de **4 questões** com gabarito e referências.
 - **Trilha reorganizada:** os módulos seguem o caminho real de quem trabalha com dados: entender, obter, tratar, analisar, proteger e prever.
