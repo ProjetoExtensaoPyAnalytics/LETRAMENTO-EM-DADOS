@@ -18,24 +18,7 @@ O objetivo do projeto é promover o **letramento em dados** entre jovens, ajudan
 
 ### As oficinas de 2024
 
-O projeto começou em 2024, com oficinas presenciais em escolas públicas de Araranguá. Usando a **metodologia Scrum**, os **estudantes participantes do projeto** se reuniam semanalmente para discutir e construir um material sólido para as oficinas, o que culminou em um conjunto de slides organizado em seis blocos:
-
-1. Conceituação — o que é um dado
-2. Geração de dados
-3. Proteção de dados
-4. Utilização de dados
-5. Como trabalhar com dados
-6. Inteligência Artificial
-
-Os slides partiam de exemplos próximos dos alunos, como o número "22", que só ganha sentido com contexto; os dados gerados por WhatsApp, Netflix e Spotify; a Lei de Acesso à Informação e o Portal da Transparência de Araranguá; golpes digitais, senhas e LGPD. A atividade prática usava dados das eleições municipais de 2024.
-
-### Análise de Resultados
-
-A experiência de 2024 resultou nos seguintes pontos:
-
-- Os exemplos do cotidiano funcionaram bem para engajar os alunos;
-- O material era genérico e **não estava ligado ao currículo oficial** que as escolas seguem;
-- Faltavam apostilas de apoio para o aluno revisar e para o professor reaplicar a oficina.
+O projeto começou com oficinas presenciais para estudantes de escolas públicas de Araranguá. A experiência mostrou que os exemplos do cotidiano engajavam os alunos, mas que o material era genérico, **não estava ligado ao currículo oficial** e não tinha apostilas para o aluno revisar nem para o professor reaplicar a oficina. Conteúdo, participantes e avaliação dessas oficinas estão no [histórico de 2024](https://github.com/ProjetoExtensaoPyAnalytics/.github/blob/main/historico/2024.md).
 
 ---
 
@@ -43,7 +26,7 @@ A experiência de 2024 resultou nos seguintes pontos:
 
 ### A retomada em 2026
 
-A partir dessa avaliação, em 2026 o material foi revisto do zero, tendo como referência as habilidades e competências previstas na **BNCC Computação para o Ensino Médio**. Foi desenvolvida uma matriz de alinhamento com as habilidades da BNCC relacionadas à compreensão e a utilização de dados e o material das oficinas já desenvolvido em 2024. Isso permitiu indificar, módulo a módulo, o que manter, o que completar e o que criar. As principais mudanças foram:
+A partir dessa avaliação, em 2026 o material foi revisto do zero, tendo como referência as habilidades e competências previstas na **BNCC Computação para o Ensino Médio**. Foi desenvolvida uma matriz de alinhamento com as habilidades da BNCC relacionadas à compreensão e a utilização de dados e o material das oficinas já desenvolvido em 2024. Isso permitiu identificar, módulo a módulo, o que manter, o que completar e o que criar. As principais mudanças foram:
 
 - **Apostilas para cada módulo:** além dos slides para as oficinas, foram construídas apostilas. Todas seguem o mesmo molde: apresentação, objetivos, box de alinhamento à BNCC, teoria, glossário, atividade prática, quiz de **4 questões** com gabarito e referências.
 - **Trilha reorganizada:** os módulos seguem o caminho real de quem trabalha com dados: entender, obter, tratar, analisar, proteger e prever.
