@@ -1,6 +1,6 @@
 # Letramento em Dados
 
-Essa é uma iniciativa do **PyAnalytics**, projeto de extensão da UFSC - Campus Araranguá, em especial da frente de **Extensão e Letramento em Dados**, que tem como objetivo levar a cultura de dados para estudantes do ensino médio das escolas públicas de Araranguá, desenvolvendo o pensamento crítico sobre informação e o uso de ferramentas analíticas para entender a própria realidade.
+Essa é uma iniciativa do **PyAnalytics**, projeto de extensão da UFSC - Campus Araranguá, em especial da frente de **Letramento em Dados**, que tem como objetivo levar a cultura, o conhecimento e prática de dados para estudantes do ensino médio das escolas públicas de Araranguá, desenvolvendo o pensamento crítico sobre informação e o uso de ferramentas analíticas para entender a própria realidade.
 
 O produto final deste projeto consiste em uma trilha de conteúdos com **seis módulos**, cada um acompanhado de uma apostila, atividades práticas e bases de dados para exercícios. Os conteúdos vão desde o que é um dado até a criação de um modelo simples de **Inteligência Artificial**, passando por obtenção, limpeza, análise, visualização e proteção de dados.
 
