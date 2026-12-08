@@ -4,8 +4,6 @@ Essa é uma iniciativa do **PyAnalytics**, projeto de extensão da UFSC - Campus
 
 O produto final deste projeto consiste em uma trilha de conteúdos com **seis módulos**, cada um acompanhado de uma apostila, atividades práticas e bases de dados para exercícios. Os conteúdos vão desde o que é um dado até a criação de um modelo simples de **Inteligência Artificial**, passando por obtenção, limpeza, análise, visualização e proteção de dados.
 
-A seguir serão apresentados em detalhes os Objetivos, a Metodologia e o Desenvolvimento do projeto, desde as primeiras oficinas em **2024** até a retomada em **2026**.
-
 ## Objetivo do Projeto
 
 O objetivo do projeto é promover o **letramento em dados** entre jovens, ajudando-os a ler, questionar e usar dados no seu dia a dia. Isso inclui:
@@ -14,17 +12,13 @@ O objetivo do projeto é promover o **letramento em dados** entre jovens, ajudan
 - **Professores e escolas:** oferecer material didático gratuito e alinhado à BNCC Computação, pronto para ser aplicado em sala de aula.
 - **Comunidade de Araranguá:** aproximar a população dos dados públicos do município e do uso de evidências na tomada de decisão.
 
-## Metodologia
-
-### As oficinas de 2024
+## Como começou: as oficinas de 2024
 
 O projeto começou com oficinas presenciais para estudantes de escolas públicas de Araranguá. A experiência mostrou que os exemplos do cotidiano engajavam os alunos, mas que o material era genérico, **não estava ligado ao currículo oficial** e não tinha apostilas para o aluno revisar nem para o professor reaplicar a oficina. Conteúdo, participantes e avaliação dessas oficinas estão no [histórico de 2024](https://github.com/ProjetoExtensaoPyAnalytics/.github/blob/main/historico/2024.md).
 
 ---
 
-## Desenvolvimento
-
-### A retomada em 2026
+## A retomada em 2026
 
 A partir dessa avaliação, em 2026 o material foi revisto do zero, tendo como referência as habilidades e competências previstas na **BNCC Computação para o Ensino Médio**. Foi desenvolvida uma matriz de alinhamento com as habilidades da BNCC relacionadas à compreensão e a utilização de dados e o material das oficinas já desenvolvido em 2024. Isso permitiu identificar, módulo a módulo, o que manter, o que completar e o que criar. As principais mudanças foram:
 
